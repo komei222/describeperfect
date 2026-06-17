@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+output/
+*.log
+.next/
+.vercel
+.playwright-mcp/
+.claude/
+data/chrome-profile/
+tmp-*.md
+tsconfig.tsbuildinfo
+data/gmail-oauth-credentials.json
+data/gmail-token.json
+data/browser-session.json
+*.png

@@ -1,0 +1,47 @@
+{
+  "name": "describeperfect",
+  "version": "1.0.0",
+  "description": "AI-powered YouTube description service",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "process": "npx tsx scripts/process-video.ts",
+    "scrape": "npx tsx scripts/scrape-transcript.ts",
+    "generate": "npx tsx scripts/generate-description.ts",
+    "outreach": "npx tsx scripts/send-outreach.ts",
+    "setup": "npx tsx scripts/setup-browser.ts",
+    "checkin": "npx tsx scripts/daily-checkin.ts",
+    "gmail-auth": "npx tsx scripts/gmail-auth.ts",
+    "followup": "npx tsx scripts/send-followup.ts",
+    "round2": "npx tsx scripts/outreach-round2.ts"
+  },
+  "dependencies": {
+    "@google-analytics/admin": "^9.0.1",
+    "@google-analytics/data": "^5.2.1",
+    "@google/genai": "^1.41.0",
+    "@google/generative-ai": "^0.21.0",
+    "csv-parse": "^5.5.0",
+    "dotenv": "^16.4.0",
+    "firebase": "^12.9.0",
+    "firebase-admin": "^13.6.1",
+    "googleapis": "^171.4.0",
+    "next": "^15.1.0",
+    "nodemailer": "^6.9.0",
+    "playwright": "^1.58.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^20.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
